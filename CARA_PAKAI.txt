@@ -1,13 +1,27 @@
-BELAJAR TKA SDN 1 PETUGURAN (BAHASA INDONESIA & MATEMATIKA)
-Dikembangkan oleh: Titik Ambarwati - Guru SD Negeri 1 Petuguran
-=================================================================
+BELAJAR TKA SD NEGERI 1 PETUGURAN
 
-CARA MENGGUNAKAN (OFFLINE DI LAPTOP / KOMPUTER):
-1. Ekstrak seluruh isi file ZIP ini ke dalam satu folder.
-2. Pastikan file "index.html" dan folder "assets" berada di folder yang sama.
-3. Klik dua kali (double-click) file "index.html".
-4. Aplikasi akan langsung terbuka di browser (Chrome / Edge / Firefox) tanpa perlu internet dan tanpa menginstal program apa pun.
+HALAMAN SISWA
+- Buka index.html.
+- Isi nama lengkap dan asal sekolah untuk membuka menu Materi dan Latihan.
 
-CARA MENGGUNAKAN (ONLINE DI HOSTING SEKOLAH):
-1. Unggah seluruh isi folder (index.html beserta folder assets) ke hosting sekolah, cPanel, atau GitHub Pages.
-2. Akses melalui alamat web sekolah.
+HALAMAN GURU
+- Jika aplikasi dipasang pada hosting yang mendukung folder index, buka alamat /admin/.
+- Alternatif: buka admin.html (atau admin/index.html jika dijalankan dari folder lokal).
+- Masukkan sandi guru yang berlaku. Sandi bawaan aplikasi: tka123.
+- Tombol login guru tidak ditampilkan pada halaman siswa.
+
+LUPA SANDI GURU (RESET PASSWORD)
+- Pada kolom "Masukkan Sandi Guru" halaman siswa (fitur guru), klik tautan
+  "Lupa sandi guru? Reset & kirim sandi baru ke email".
+- Aplikasi membuat sandi baru otomatis, menyimpannya, lalu membuka aplikasi email
+  dengan isi sandi terbaru yang ditujukan ke titikambarwati16@gmail.com.
+- Tekan tombol kirim pada aplikasi email; sandi baru langsung berlaku.
+- Catatan: karena aplikasi berjalan tanpa server, pengiriman memakai aplikasi email
+  yang ada di perangkat (mailto). Pastikan ada aplikasi email aktif di perangkat.
+- Setelah masuk dengan sandi dari email, ganti kembali sandi melalui menu
+  "Ubah Sandi Guru" agar mudah diingat.
+
+CATATAN PENTING
+- Folder assets harus tetap berada satu tingkat di atas folder admin.
+- Jangan memindahkan index.html, admin.html, folder admin, atau folder assets secara terpisah.
+- Login berbasis JavaScript dan sandi yang disimpan di browser hanya menyamarkan akses UI, bukan keamanan server. Untuk data sensitif, gunakan autentikasi sisi server.
