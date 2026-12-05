@@ -273,3 +273,28 @@
   button.whitespace-nowrap{white-space:normal!important;flex-shrink:1!important}
   main div.justify-between{flex-wrap:wrap!important}
 }
+
+
+/* ==== KUSTOM v4: kartu Materi & Soal Utama 2 (berwarna + hover) ==== */
+.tka-card-utama2{
+  background-color:#eef2ff;
+  border-color:#c7d2fe;
+  color:#3730a3;
+}
+.tka-card-utama2:hover{
+  background-color:#e0e7ff;
+  border-color:#818cf8;
+  color:#312e81;
+}
+.tka-card-utama2 .font-bold{
+  color:#3730a3;
+}
+.tka-card-utama2:hover .font-bold{
+  color:#312e81;
+}
+.tka-card-utama2 p{
+  color:#4338ca;
+}
+.tka-card-utama2 .text-xs{
+  color:#4f46e5;
+}

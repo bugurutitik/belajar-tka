@@ -25,3 +25,19 @@ CATATAN PENTING
 - Folder assets harus tetap berada satu tingkat di atas folder admin.
 - Jangan memindahkan index.html, admin.html, folder admin, atau folder assets secara terpisah.
 - Login berbasis JavaScript dan sandi yang disimpan di browser hanya menyamarkan akses UI, bukan keamanan server. Untuk data sensitif, gunakan autentikasi sisi server.
+
+PEMBARUAN v4 — REVISI TERBARU
+- Penamaan baru: paket pertama kini bernama "Materi Utama 1 / Soal Utama 1", dan paket
+  tambahan bernama "Materi Utama 2 / Soal Utama 2". Isi paket lama tidak berubah.
+- Soal Utama 2 kini BERGAMBAR: 20 soal disertai ilustrasi SVG (bagan, diagram alir,
+  jam analog, diagram batang, neraca, susunan kubus, dll.) yang dibuat semirip mungkin
+  dengan gambar pada file PDF soal yang diunggah.
+- Kartu Materi Utama 2 dan Soal Utama 2 kini berwarna (ungu lembut) dan berubah warna
+  saat disentuh mouse, seperti kartu menu lainnya.
+- Reset sandi guru: kini membuka jendela Gmail (tulis pesan baru) di tab baru yang sudah
+  berisi sandi terbaru untuk titikambarwati16@gmail.com — tinggal tekan Kirim.
+  Bila Gmail gagal terbuka, aplikasi otomatis membuka aplikasi email bawaan (mailto).
+- Rekap siswa lintas perangkat: bila dipasang di hosting dengan dukungan PHP, file api.php
+  menyatukan rekap dari SEMUA browser/laptop/HP ke server (file data_tka.json), dan
+  dashboard guru menarik data terbaru tiap 15 detik. Tanpa PHP, penyimpanan tetap
+  lokal per perangkat dan fitur Ekspor/Impor JSON tetap berfungsi.
