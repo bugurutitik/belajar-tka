@@ -298,3 +298,43 @@
 .tka-card-utama2 .text-xs{
   color:#4f46e5;
 }
+
+
+/* ===== v5: gambar soal rapi (tidak diperbesar, tidak terpotong) ===== */
+.tka-figs{display:flex;flex-direction:column;align-items:center;gap:.75rem;width:100%}
+.tka-fig{display:block;width:auto;height:auto;max-width:min(100%,680px);max-height:min(72vh,480px);object-fit:contain;background:#fff;border:1px solid #e2e8f0;border-radius:.6rem;padding:.35rem;box-shadow:0 1px 2px rgba(15,23,42,.06)}
+@media (max-width:640px){.tka-fig{max-height:60vh;padding:.2rem}}
+
+
+/* ===== v9: kelas Tailwind yang belum ada di CSS (ukuran huruf SVG dll.) ===== */
+.bg-amber-100{background-color:#fef3c7}
+.bg-amber-50\/60{background-color:rgba(255,251,235,0.6)}
+.bg-rose-100{background-color:#ffe4e6}
+.bg-sky-500{background-color:#0ea5e9}
+.bg-transparent{background-color:transparent}
+.border-0{border-width:0}
+.border-dashed{border-style:dashed}
+.border-white\/30{border-color:rgba(255,255,255,.3)}
+.divide-slate-100>:not(:last-child){border-color:#f1f5f9}
+.fill-amber-800{fill:#92400e}
+.fill-emerald-700{fill:#047857}
+.fill-sky-700{fill:#0369a1}
+.fill-slate-500{fill:#64748b}
+.from-sky-700{--tw-gradient-from:#0369a1;--tw-gradient-stops:var(--tw-gradient-via-stops,var(--tw-gradient-position),var(--tw-gradient-from) var(--tw-gradient-from-position,0%),var(--tw-gradient-to,transparent) var(--tw-gradient-to-position,100%))}
+.list-decimal{list-style-type:decimal}
+.max-w-\[420px\]{max-width:420px}
+.ml-1{margin-left:.25rem}
+.mt-2\.5{margin-top:.625rem}
+.p-0{padding:0}
+.pb-1\.5{padding-bottom:.375rem}
+.pl-4{padding-left:1rem}
+.rounded-\[2px\]{border-radius:2px}
+.select-none{user-select:none}
+.text-\[7\.5px\]{font-size:7.5px}
+.text-\[8\.5px\]{font-size:8.5px}
+.text-\[8px\]{font-size:8px}
+.text-\[9px\]{font-size:9px}
+.text-violet-700{color:#6d28d9}
+.to-emerald-600{--tw-gradient-to:#059669}
+.underline{text-decoration-line:underline}
+.via-sky-600{--tw-gradient-via:#0284c7;--tw-gradient-via-stops:var(--tw-gradient-position),var(--tw-gradient-from) var(--tw-gradient-from-position,0%),var(--tw-gradient-via) 50%,var(--tw-gradient-to) var(--tw-gradient-to-position,100%);--tw-gradient-stops:var(--tw-gradient-via-stops)}
