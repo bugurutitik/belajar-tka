@@ -41,3 +41,45 @@ PEMBARUAN v4 — REVISI TERBARU
   menyatukan rekap dari SEMUA browser/laptop/HP ke server (file data_tka.json), dan
   dashboard guru menarik data terbaru tiap 15 detik. Tanpa PHP, penyimpanan tetap
   lokal per perangkat dan fitur Ekspor/Impor JSON tetap berfungsi.
+
+PEMBARUAN v5
+- Rekap lintas perangkat & reset sandi otomatis via Google Apps Script: lihat PANDUAN_AKTIFKAN_SERVER.md
+  (isi API_URL di assets/config.js). Tanpa ini, rekap hanya tersimpan per perangkat (GitHub Pages tak mendukung PHP).
+- Gambar soal dirapikan (dipangkas, tidak diperbesar paksa); gambar soal 15 Mtk Utama 2 diperbaiki.
+- Dashboard guru: menu unduh PDF Materi, Soal, Kunci & Pembahasan (folder assets/pdf).
+
+PEMBARUAN v7
+- Login guru memakai username & password (tab "Akun" di Google Sheet). Reset password dikirim ke email akun.
+- Semua PDF berukuran F4 (21 x 33 cm), hemat halaman; gambar soal diperkecil, pilihan jawaban tanpa kotak.
+- Info sumber soal (Pusat Asesmen Pendidikan) di aplikasi dan di cover PDF.
+- Kartu Strategi Mengerjakan Soal (Bahasa Indonesia & Matematika) di menu Materi dan di PDF Materi.
+
+PEMBARUAN v8
+- Kartu Strategi diganti sesuai dokumen (Literasi & Numerasi) + bagian "6 Tips Cerdas Mengerjakan TKA di Laptop".
+- PDF: spasi pilihan jawaban dan jarak soal-ke-pilihan dirapatkan; gambar soal diperkecil lagi; soal boleh
+  berlanjut ke halaman berikutnya (gambar tidak dipotong) sehingga tidak ada ruang kosong besar di bawah halaman.
+- PDF Materi: jawaban "Coba Dulu! Latihan Mini" sekarang ikut tercetak.
+
+PEMBARUAN v9
+- Materi: perbaikan tampilan diagram (ukuran huruf SVG yang hilang di CSS, teks keluar kotak/bertumpuk,
+  label terpotong). Di layar HP, diagram padat dapat digeser ke samping agar huruf tetap terbaca.
+- PDF: seluruh teks sumber informasi (Sumber teks/URL/dengan penyesuaian) dihapus; spasi baris soal dan pilihan jawaban
+  dirapatkan dan disamakan.
+
+PEMBARUAN v10
+- PDF Soal: perbaikan pilihan jawaban/tabel Benar-Salah yang hilang pada soal pilihan ganda kompleks dan kategori
+  (205 soal diperiksa otomatis terhadap data). Gambar soal diperkecil 13% (kecuali Utama 2 Mtk & Utama 2 BI),
+  spasi pilihan jawaban dan jarak soal-ke-pilihan dirapatkan.
+
+PEMBARUAN v11 (PDF Soal)
+- Jarak soal ke pilihan jawaban dirapatkan (dihitung otomatis per soal); jarak antar baris pilihan disamakan
+  dengan jarak baris teks soal; tinggi baris tabel Benar/Salah dipendekkan.
+- Gambar soal diperkecil 13% lagi (kecuali Utama 2 BI & Utama 2 Mtk); gambar pada pilihan/tabel Utama 2 Mtk diperkecil 20%.
+
+PEMBARUAN v12 (Soal Utama 2 disamakan dengan PDF resmi)
+- Ditambahkan ilustrasi yang ada di PDF resmi tetapi belum ada di aplikasi:
+  Bahasa Indonesia: no. 4-5 (bakwan), 9-10 (meteor), 11-12 (Giga: 3 gambar), 13-15 (Cap Go Meh: 2 gambar), 16-18 (kota),
+  19-21 (Rara), 22-24 (Arul), 25-27 (nelayan), 28-30 (Lianne).
+  Matematika: no. 3-4 (karung beras), 5 (karung 100 kg), 8 (magnet), 11 (bahan keju), 12 (kalender), 24 (keset), 26 (grafik Tangerang).
+- Koreksi isi: BI no.1 (teks pilihan sesuai gambar bagan), BI no.7 (typo), MTK no.17 (pilihan berupa 4 gambar botol, kunci B),
+  MTK no.26 (kunci C sesuai gambar). Sisipan gambar di teks soal memakai token [[img:nama-gambar]].
